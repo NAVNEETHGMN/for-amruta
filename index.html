@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You</title>
+  <!-- Comfortaa + Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Comfortaa:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================
+       SECTION 1: Intro with Hollow Heart
+       ========================================= -->
+  <section id="intro-section" class="screen active">
+    <div class="heart-wrapper" id="heart-wrapper">
+      <svg class="hollow-heart" viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path 
+          d="M100 165C100 165 18 112 18 56C18 31.6995 37.6995 12 62 12C76.7 12 89.7 19.2 100 30.3C110.3 19.2 123.3 12 138 12C162.3 12 182 31.6995 182 56C182 112 100 165 100 165Z" 
+          stroke="#E05263" 
+          stroke-width="6.5" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"
+        />
+      </svg>
+
+      <div class="heart-content" id="heart-content">
+        <h1 class="greeting">Hey there,<br>Cutie</h1>
+        <button id="enter-btn" class="pastel-btn">Tap me ♥</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       SECTION 2: The "Turning 90" Roast
+       ========================================= -->
+  <section id="roast-section" class="screen hidden">
+    <div class="roast-content">
+      <span class="handwritten-tag">Gng you're old as fuck 👵🏽</span>
+      
+      <h2>
+        Happy <span class="strike">19th</span><br>
+        <span class="big-ninety">90th</span> Birthday!
+      </h2>
+
+      <p class="lead-line">
+        Honestly wild that you’re practically a senior citizen now while I’m still so young.
+      </p>
+
+      <p class="sub-line">
+        Take it easy on the dancing you might get arthritis or something!!
+      </p>
+
+      <div class="btn-slot">
+        <button id="runaway-btn" class="pastel-btn big-btn">alright, show me the real stuff →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Circular Wipe Overlay for Section 2 -> Section 3 -->
+  <div id="wipe-circle" class="wipe-circle"></div>
+
+  <!-- =========================================
+       SECTION 3: Compliment + Film Reels
+       ========================================= -->
+  <section id="cute-section" class="screen hidden">
+    
+    <!-- FILM REEL 1 -->
+    <div class="film-strip strip-one" aria-hidden="true">
+      <div class="film-track">
+        <div class="film-frame"><img src="images/pic1.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic2.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic3.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic4.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic5.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic6.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic7.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic8.jpg" alt=""></div>
+        <!-- Duplicate Set -->
+        <div class="film-frame"><img src="images/pic1.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic2.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic3.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic4.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic5.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic6.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic7.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic8.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <!-- CENTER COMPLIMENT -->
+    <div class="center-letter">
+      <span class="handwritten-tag">okay jokes aside...</span>
+      <h2>You're sooo cute Amrutaaa♥</h2>
+      <p class="lead-line">
+        Seriously though, you're like annoyingly cute. Even from miles away, I can't stop simping over how beautiful you are.
+      </p>
+      <p class="sub-line" style="margin-bottom: 1.4rem;">
+        I could literally stare at your smile all day...
+      </p>
+      <button id="to-ghost-btn" class="pastel-btn">and one more thing... →</button>
+    </div>
+
+    <!-- FILM REEL 2 -->
+    <div class="film-strip strip-two" aria-hidden="true">
+      <div class="film-track">
+        <div class="film-frame"><img src="images/pic5.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic6.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic7.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic8.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic1.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic2.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic3.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic4.jpg" alt=""></div>
+        <!-- Duplicate Set -->
+        <div class="film-frame"><img src="images/pic5.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic6.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic7.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic8.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic1.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic2.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic3.jpg" alt=""></div>
+        <div class="film-frame"><img src="images/pic4.jpg" alt=""></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================
+       SECTION 4: Ghost Filter Jumpscare Fake-Out
+       ========================================= -->
+  <section id="ghost-section" class="screen hidden">
+    <div class="spooky-fog" aria-hidden="true"></div>
+    <div class="spooky-vignette" aria-hidden="true"></div>
+
+    <div class="ghost-content">
+      <span class="spooky-tag">...well, you're cute MOST of the time 👻</span>
+      
+      <div class="cursed-photo-frame">
+        <!-- Put your ghost-filter photo in images/ghost.jpg -->
+        <img src="images/ghost.jpg" alt="Spooky ghost filter" />
+        <p class="cursed-caption">Please save me from this demon...</p>
+      </div>
+
+      <button id="to-envelope-btn" class="spooky-btn">okay sorry, open your real gift →</button>
+    </div>
+  </section>
+
+  <!-- =========================================
+       SECTION 5: Interactive Envelope + Long Letter
+       ========================================= -->
+  <section id="letter-section" class="screen hidden">
+    <div class="envelope-stage">
+      <p class="tap-hint" id="tap-hint">tap the envelope to open ♥</p>
+
+      <div class="envelope-wrapper" id="envelope-wrapper">
+        <div class="envelope-back"></div>
+        <div class="envelope-flap"></div>
+
+        <div class="letter-sheet" id="letter-sheet">
+          <div class="letter-header">
+            <span class="handwritten-tag">December 24 • Happy 19th</span>
+            <h3>To My Favorite Person,</h3>
+          </div>
+
+          <div class="letter-body">
+            <p>
+              Hey there. Wow, you’re turning 19 today. It’s been almost half a year since we met. I still remember seeing you for the first time in class and telling Moodev and Bestin that there’s a baddie in my class 😂😂 (well, my opinion obviously hasn’t changed). I remember how much I started admiring you when you started opening up to me, how I started respecting you as a person more and more, and how much I liked—and still continue to like—being your best friend.
+            </p>
+            <p>
+              I wanted to do something special for your birthday, but I really didn’t know what to do. I know this isn’t much, but it’s all I could think of doing. I tried actually learning HTML to make the website, gave up around page 2, and mostly vibe-coded it instead, sorry. I hope you liked it, or at least that it brought a smile to your face. I like it when you smile. Not the ghost smile though—that’s just scary 👻.
+            </p>
+            <p>
+              Keeping all the jokes aside, you are maybe the closest person to me right now, and you’re the person I’m most comfortable around. I don’t know if you’ll believe this, but no one has ever made me feel this comfortable 🫂🫂. I always feel like sharing every little thing that happens in my life with you, and I feel so excited knowing what’s happening in yours. Thanks for being there for me, even when I cried like a baby on the phone 😭😭, and thanks for giving me another chance even after I acted weird those first few days. I really do love you a lot, bbg. Please continue loving my hopeless ass and let me love you too. I’m missing you a lot, di.
+            </p>
+            <p>
+              You’re a good person, Amruta. I know because I’ve seen the kind of person you are firsthand. Your dreams are amazing—work on them, di. I know you can make it work because you are amazing. I hope that one day I’ll get to see you achieve all those dreams. PS: When you get famous, don’t forget to take care of me too. 
+            </p>
+            <p>
+              Happy Birthday, girl. I hope you enjoy the day to the fullest. I hope that I’ll be there to wish you on your next birthday as well, and the one after that, and all the ones after that. This is my first time writing a letter like this, so pls ignore my mistakes. I hope you liked this small gift I made you—I know it’s not anything too special, but still, I hope you liked it. (And even if you didn’t, I’m buying you cup noodles when we get back anyways, so you can be excited about that.)
+            </p>
+            <p>
+              Thanks for making my year infinitely better—I know I wouldn’t be this happy without you. I hope you have a crazy good year awaiting you with lots of fun, craziness, and happiness, and if it is ever even a little stressful, you know you have someone to talk to. Even if I’m a little terrible at consoling, I’d love to listen to you. Once again, wishing you a very Happy Birthday. 
+            </p>
+            <p class="letter-signoff">
+              Always yours,<br>
+              <strong>Navneeth ♥</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="envelope-front"></div>
+        <div class="wax-seal">♥</div>
+      </div>
+    </div>
+
+    <!-- Side Button to go to Section 6 (Appears after envelope opens) -->
+    <button id="to-cake-btn" class="pastel-btn side-next-btn">one last thing →</button>
+  </section>
+
+  <!-- =========================================
+       SECTION 6: Cake Cutting Finale
+       ========================================= -->
+  <section id="cake-section" class="screen hidden">
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+    <div class="cake-stage">
+      <p class="cake-prompt" id="cake-prompt">tap the cake to make a wish & cut it 🎂</p>
+
+      <!-- Interactive SVG Cake + Knife -->
+      <div class="cake-box" id="cake-box">
+        <!-- Animated Knife -->
+        <svg class="cake-knife" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M40 16H112C115 16 116 20 113 23C104 30 75 32 40 28V16Z" fill="#FFF8F0" stroke="#5A464C" stroke-width="2.5"/>
+          <rect x="6" y="14" width="34" height="14" rx="6" fill="#E05263" stroke="#5A464C" stroke-width="2.5"/>
+        </svg>
+
+        <!-- Cake SVG with Separate Cuttable Slice -->
+        <svg class="birthday-cake" viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Plate -->
+          <ellipse cx="130" cy="196" rx="112" ry="14" fill="#FDECE4" stroke="#E05263" stroke-width="3"/>
+
+          <!-- Candle & Flickering Flame -->
+          <g class="candle-group">
+            <rect x="123" y="42" width="14" height="36" rx="4" fill="#FFF8F0" stroke="#E05263" stroke-width="3"/>
+            <path d="M123 52L137 58M123 64L137 70" stroke="#E05263" stroke-width="2.5"/>
+            <path class="candle-flame" d="M130 14C130 14 140 26 140 33C140 38.5 135.5 42 130 42C124.5 42 120 38.5 120 33C120 26 130 14 130 14Z" fill="#FFB347"/>
+            <circle class="candle-flame-core" cx="130" cy="34" r="4" fill="#FFF8F0"/>
+          </g>
+
+          <!-- Main Cake Body (Left/Center) -->
+          <g class="cake-main">
+            <!-- Bottom Tier -->
+            <path d="M44 132H154V186C154 190 150 193 145 193H53C48 193 44 190 44 186V132Z" fill="#F7A1AC" stroke="#5A464C" stroke-width="3"/>
+            <!-- Frosting Drips Bottom -->
+            <path d="M44 132H154V146C146 154 138 142 130 149C122 156 112 142 104 149C96 156 86 142 78 149C70 156 60 142 52 148L44 144V132Z" fill="#FFF8F0" stroke="#5A464C" stroke-width="2.5" stroke-linejoin="round"/>
+            
+            <!-- Top Tier -->
+            <path d="M64 80H154V132H64V80Z" fill="#E05263" stroke="#5A464C" stroke-width="3"/>
+            <!-- Frosting Drips Top -->
+            <path d="M64 80H154V94C146 101 138 90 130 96C122 102 112 90 104 96C96 102 86 90 78 96C70 102 64 93 64 93V80Z" fill="#FFF8F0" stroke="#5A464C" stroke-width="2.5" stroke-linejoin="round"/>
+          </g>
+
+          <!-- Separate Cake Slice (Right side — slides out when cut!) -->
+          <g class="cake-slice">
+            <!-- Bottom Tier Slice -->
+            <path d="M154 132H216V186C216 190 212 193 207 193H154V132Z" fill="#F7A1AC" stroke="#5A464C" stroke-width="3"/>
+            <!-- Inner Cream Layer Revealed on Cut Edge -->
+            <rect x="154" y="156" width="60" height="8" fill="#FFF8F0"/>
+            <!-- Frosting Bottom Slice -->
+            <path d="M154 132H216V145C208 152 198 142 190 148C182 154 172 142 164 148L154 144V132Z" fill="#FFF8F0" stroke="#5A464C" stroke-width="2.5" stroke-linejoin="round"/>
+
+            <!-- Top Tier Slice -->
+            <path d="M154 80H196V132H154V80Z" fill="#E05263" stroke="#5A464C" stroke-width="3"/>
+            <!-- Inner Cream Layer Top -->
+            <rect x="154" y="104" width="40" height="7" fill="#FFF8F0"/>
+            <!-- Frosting Top Slice -->
+            <path d="M154 80H196V93C188 100 178 90 170 96C162 101 154 93 154 93V80Z" fill="#FFF8F0" stroke="#5A464C" stroke-width="2.5" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Ending Text (Revealed right after cutting the cake) -->
+      <div class="ending-message" id="ending-message">
+        <span class="handwritten-tag">happy 19th, cutie ♥</span>
+        <h2>That's it for this little adventure</h2>
+        <p>
+          Go enjoy your birthday to the fullest today—eat lots of actual cake for the both of us, and call me whenever you're free. I love you!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
